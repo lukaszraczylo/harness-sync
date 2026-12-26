@@ -4,7 +4,7 @@ go 1.26.12
 
 require (
 	charm.land/huh/v2 v2.0.3
-	github.com/lukaszraczylo/oss-telemetry v0.2.5
+	github.com/lukaszraczylo/oss-telemetry v0.2.9
 	github.com/pelletier/go-toml/v2 v2.4.3
 	github.com/spf13/afero v1.16.1
 	github.com/spf13/cobra v1.10.2
@@ -17,7 +17,7 @@ require (
 	charm.land/bubbletea/v2 v2.4.1 // indirect
 	charm.land/lipgloss/v2 v2.1.1 // indirect
 	github.com/atotto/clipboard v0.1.4 // indirect
-	github.com/bits-and-blooms/bitset v1.30.1 // indirect
+	github.com/bits-and-blooms/bitset v1.30.2 // indirect
 	github.com/catppuccin/go v0.3.0 // indirect
 	github.com/charmbracelet/colorprofile v0.4.3 // indirect
 	github.com/charmbracelet/ultraviolet v0.0.0-20261204153200-39a299002c94 // indirect
